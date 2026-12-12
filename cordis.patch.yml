@@ -1,0 +1,4 @@
+# dsh-chat-bookmarks bundle patch
+- insert:
+    - id: dsh-chat-bookmarks
+      name: dsh-chat-bookmarks
